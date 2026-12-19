@@ -16,8 +16,8 @@ Display the rotated linked list.
 ```
 /*
 Program to  Right Rotation LinkedList
-Developed by: GEETHU R
-Register Number: 212224040089
+Developed by: V.B.LAKSHA
+Register Number: 212224220051
 */
 ```
 ```
